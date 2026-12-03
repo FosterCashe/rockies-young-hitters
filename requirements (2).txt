@@ -1,0 +1,10 @@
+pybaseball
+baseball-stats-python
+duckdb
+pyarrow
+requests
+pandas<3
+numpy>=2,<2.5
+pymc
+nutpie
+arviz
