@@ -80,4 +80,4 @@ One detail worth knowing: the team code `COL` means Colorado in MLB data and Col
 
 ## How this was built
 
-Built with Claude as a coding assistant, which wrote most of the Python and SQL. I chose the question, directed the analysis, ran the pipeline, and checked the results.
+Built with Claude as a coding assistant, which wrote most of the Python and SQL. I chose the question, directed the analysis, ran the pipeline, and checked the results. I wanted this done quickly so Claude was a life-saver!
